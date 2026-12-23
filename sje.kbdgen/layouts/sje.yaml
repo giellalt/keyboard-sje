@@ -7,6 +7,9 @@ android:
   config:
     spellerPackageKey: https://pahkat.uit.no/main/packages/speller-sje?channel=nightly&platform=mobile
     spellerPath: sje.bhfst
+    # These replace the two lines above, which only older versions of kbdgen read.
+    proofingPackage: main/proofing-sje
+    proofingTag: sje
   primary:
     layers:
       default: |
@@ -32,6 +35,9 @@ iOS:
   config:
     spellerPackageKey: https://pahkat.uit.no/main/packages/speller-sje?channel=nightly&platform=mobile
     spellerPath: sje.bhfst
+    # These replace the two lines above, which only older versions of kbdgen read.
+    proofingPackage: main/proofing-sje
+    proofingTag: sje
   primary:
     layers:
       default: |
